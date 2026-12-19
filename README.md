@@ -115,8 +115,8 @@
    [available as open-access papers]
 
    For LoKI-GM   
-   [] Alves L L et al "LoKI-GM: a global model framework for plasma chemistry studies" 2026 Plasma Sources Sci. Technol. 35 113001 (https://doi.org/10.1088/1361-6595/aec193)
-   [available as open-access paper]       
+   [] Alves L L et al "LoKI-GM: a global model framework for plasma chemistry studies" 2026 Plasma Sources Sci. Technol. 35 113001 (https://doi.org/10.1088/1361-6595/aec193)    
+   [available as open-access paper]          
    [] LoKI-GM (https://doi.org/10.57859/ulisboa-istipfn.000062)
 
 11. Acknowledgments   
